@@ -550,6 +550,10 @@ target_sources(${PROJECT_NAME} PRIVATE
     Filmmaker/Filmmaker.cpp
     Filmmaker/Filmmaker.h
     Filmmaker/FilmmakerCommand.cpp
+    Filmmaker/FilmmakerCommand.h
+    Filmmaker/ToolBridge/ToolBridge.cpp
+    Filmmaker/ToolBridge/ToolBridge.h
+    Filmmaker/ToolBridge/ToolBridgeMath.h
     Filmmaker/FilmmakerCommandUtil.cpp
     Filmmaker/FilmmakerCommandUtil.h
     Filmmaker/MarkerCommand.cpp
