@@ -25,6 +25,13 @@ add_executable(RecoilPivotMarkerMathTests
 target_compile_features(RecoilPivotMarkerMathTests PRIVATE cxx_std_17)
 add_test(NAME RecoilPivotMarkerMathTests COMMAND RecoilPivotMarkerMathTests)
 
+add_executable(ToolBridgeMathTests
+    ../Automation/tests/tool-bridge-math-tests.cpp
+    Filmmaker/ToolBridge/ToolBridgeMath.h
+)
+target_compile_features(ToolBridgeMathTests PRIVATE cxx_std_17)
+add_test(NAME ToolBridgeMathTests COMMAND ToolBridgeMathTests)
+
 add_executable(SceneMarkerMathTests
     ../Automation/tests/scene-marker-math-tests.cpp
     SceneMarkerMath.h

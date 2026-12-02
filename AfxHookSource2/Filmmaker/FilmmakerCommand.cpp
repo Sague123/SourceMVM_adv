@@ -1,6 +1,7 @@
 // Console command surface for the filmmaker demo browser: mirv_filmmaker.
 // Kept in its own translation unit; registers via the CON_COMMAND macro.
 
+#include "FilmmakerCommand.h"
 #include "FilmmakerDebugCommand.h" // MvmCommandTrace (the mvm_debug post-command state dumper)
 #include "FilmmakerHealth.h"       // "health": did the version-coupled machinery resolve?
 #include "Debug/GpuPassProfiler.h" // "gpuprofile": GPU time of the hook's own passes
@@ -263,6 +264,12 @@ void DoRemoveFolder(const char* arg) {
 } // namespace
 
 CON_COMMAND(mirv_filmmaker, "Browse and play CS2 demos (filmmaker tool).") {
+	FilmmakerCommand_Run(args);
+}
+
+// The dispatcher itself (FilmmakerCommand.h): the console command above and the tool bridge
+// (ToolBridge/ToolBridge.h) both run it.
+void FilmmakerCommand_Run(advancedfx::ICommandArgs* args) {
 	const char* cmd = args->ArgV(0);
 	const int argc = args->ArgC();
 	Filmmaker::MvmCommandTrace trace(args);

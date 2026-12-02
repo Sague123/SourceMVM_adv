@@ -43,6 +43,7 @@ they disagree, follow the intent, then update the implementation and the documen
 | Decals and media on map surfaces (`mirv_filmmaker decals`) | [`world-decals.md`](features/world-decals.md) |
 | Event FX presets: cues on kills, grenades, the bomb and markers (`mirv_filmmaker eventfx`) | [`event-fx.md`](features/event-fx.md) |
 | Scene object rigs: attachments, pose keys and camera objects | [`scene-object-rigs.md`](features/scene-object-rigs.md) |
+| Tool bridge for external editors (`mirv.mvmCall`, `mvm_tool`) | [`tool-bridge.md`](features/tool-bridge.md) |
 | Runtime map lighting, smoke, VFX and shadows | [`whole-map-relighting.md`](effects/whole-map-relighting.md) |
 | Lighting frame timings, speed changes and their A/B switches | [`whole-map-relighting-performance.md`](effects/whole-map-relighting-performance.md) |
 | GPU cost of the hook's own render passes (`mirv_filmmaker gpuprofile`) | [`gpu-pass-profile.md`](effects/gpu-pass-profile.md) |
